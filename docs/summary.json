@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-17T15:57:59.696124+00:00",
+ "generated": "2026-12-17T20:27:22.534265+00:00",
  "next_gw": 16,
  "deadline": "2026-12-19T11:00:00+00:00",
  "entry": {
   "name": "Yo Yo Yohanna",
   "manager": "Finn Carman Kuh",
-  "overall_rank": 1180605,
+  "overall_rank": 1180606,
   "points": 888,
   "gw_points": 47,
-  "gw_rank": 7743221,
+  "gw_rank": 7743195,
   "bank": 5.9,
   "value": 103.9,
   "free_transfers": null,
@@ -34,7 +34,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": -0.174,
+   "lf_tonight": -0.175,
    "slot": 1,
    "is_captain": false
   },
@@ -51,7 +51,7 @@
    "status": "a",
    "news": "",
    "chance": null,
-   "lf_tonight": 0.702,
+   "lf_tonight": 0.712,
    "slot": 2,
    "is_captain": false
   },
@@ -68,7 +68,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": -1.031,
+   "lf_tonight": -1.036,
    "slot": 3,
    "is_captain": false
   },
@@ -80,12 +80,12 @@
    "form": 3.8,
    "xgi90": 0.14023255813953486,
    "mins_share": 0.9555555555555556,
-   "sel": 13.9,
+   "sel": 14.0,
    "proj3": 5.02,
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 0.798,
+   "lf_tonight": 0.808,
    "slot": 4,
    "is_captain": false
   },
@@ -102,7 +102,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 0.056,
+   "lf_tonight": 0.06,
    "slot": 5,
    "is_captain": false
   },
@@ -114,12 +114,12 @@
    "form": 5.2,
    "xgi90": 0.6392857142857142,
    "mins_share": 0.9333333333333333,
-   "sel": 20.6,
+   "sel": 20.5,
    "proj3": 6.77,
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": -0.351,
+   "lf_tonight": -0.355,
    "slot": 6,
    "is_captain": false
   },
@@ -131,12 +131,12 @@
    "form": 5.6,
    "xgi90": 0.6,
    "mins_share": 0.9333333333333333,
-   "sel": 16.1,
+   "sel": 16.0,
    "proj3": 6.86,
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 0.349,
+   "lf_tonight": 0.345,
    "slot": 7,
    "is_captain": false
   },
@@ -148,12 +148,12 @@
    "form": 7.2,
    "xgi90": 0.43739591218773655,
    "mins_share": 0.9785185185185186,
-   "sel": 24.0,
+   "sel": 23.9,
    "proj3": 7.57,
    "status": "a",
    "news": "",
    "chance": null,
-   "lf_tonight": -0.191,
+   "lf_tonight": -0.188,
    "slot": 8,
    "is_captain": false
   },
@@ -170,7 +170,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 0.643,
+   "lf_tonight": 0.652,
    "slot": 9,
    "is_captain": true
   },
@@ -187,7 +187,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 0.868,
+   "lf_tonight": 0.875,
    "slot": 10,
    "is_captain": false
   },
@@ -199,12 +199,12 @@
    "form": 6.6,
    "xgi90": 1.1210526315789473,
    "mins_share": 0.29555555555555557,
-   "sel": 3.2,
+   "sel": 3.3,
    "proj3": 6.01,
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 0.16,
+   "lf_tonight": 0.171,
    "slot": 11,
    "is_captain": false
   },
@@ -221,7 +221,7 @@
    "status": "a",
    "news": "",
    "chance": null,
-   "lf_tonight": -0.169,
+   "lf_tonight": -0.17,
    "slot": 12,
    "is_captain": false
   },
@@ -233,12 +233,12 @@
    "form": 3.0,
    "xgi90": 0.20074074074074072,
    "mins_share": 0.9,
-   "sel": 22.6,
+   "sel": 22.4,
    "proj3": 2.9,
    "status": "d",
    "news": "Illness - 75% chance of playing",
    "chance": 75,
-   "lf_tonight": -0.677,
+   "lf_tonight": -0.697,
    "slot": 13,
    "is_captain": false
   },
@@ -255,7 +255,7 @@
    "status": "a",
    "news": "",
    "chance": null,
-   "lf_tonight": 0.047,
+   "lf_tonight": 0.048,
    "slot": 14,
    "is_captain": false
   },
@@ -272,7 +272,7 @@
    "status": "a",
    "news": "",
    "chance": null,
-   "lf_tonight": -0.514,
+   "lf_tonight": -0.515,
    "slot": 15,
    "is_captain": false
   }
@@ -311,7 +311,8 @@
       "form 5.0, 5.5 ppg",
       "xGC/90 1.35",
       "next 3: IPS(H) FUL(A) TOT(A) (FDR 2.3)",
-      "27.7% owned"
+      "27.8% owned",
+      "51k net transfers in this GW"
      ],
      "delta": 4.75
     }
@@ -330,8 +331,8 @@
       "form 7.0, 5.1 ppg",
       "xGC/90 1.37",
       "next 3: COV(H) TOT(A) CRY(A) (FDR 2.3)",
-      "11.5% owned",
-      "207k net transfers in this GW"
+      "11.6% owned",
+      "216k net transfers in this GW"
      ],
      "delta": 4.14
     },
@@ -369,9 +370,9 @@
       "form 6.4, 4.7 ppg",
       "xGI/90 0.36",
       "next 3: NEW(H) IPS(A) COV(A) (FDR 2.3)",
-      "3.4% owned (differential)",
+      "3.5% owned (differential)",
       "price rise likely tonight (75%), buy before it goes up",
-      "89k net transfers in this GW"
+      "92k net transfers in this GW"
      ],
      "delta": 6.92
     },
@@ -391,8 +392,8 @@
       "form 6.0, 4.7 ppg",
       "xGI/90 0.37",
       "next 3: AVL(H) COV(A) IPS(A) (FDR 2.3)",
-      "4.6% owned (differential)",
-      "82k net transfers in this GW"
+      "4.7% owned (differential)",
+      "84k net transfers in this GW"
      ],
      "delta": 6.68
     }
@@ -410,8 +411,8 @@
       "form 7.0, 5.1 ppg",
       "xGC/90 1.37",
       "next 3: COV(H) TOT(A) CRY(A) (FDR 2.3)",
-      "11.5% owned",
-      "207k net transfers in this GW"
+      "11.6% owned",
+      "216k net transfers in this GW"
      ],
      "delta": 6.59
     },
@@ -449,7 +450,7 @@
       "form 5.4, 5.8 ppg",
       "xGI/90 0.63",
       "next 3: CHE(A) LEE(H) LIV(H) (FDR 3.7)",
-      "31.5% owned (template)"
+      "31.6% owned (template)"
      ],
      "delta": 0.78
     },
@@ -469,9 +470,9 @@
       "form 3.8, 5.3 ppg",
       "xGI/90 0.54",
       "next 3: COV(H) TOT(A) CRY(A) (FDR 2.3)",
-      "31.6% owned (template)",
-      "price rise likely tonight (87%), buy before it goes up",
-      "115k net transfers in this GW"
+      "31.7% owned (template)",
+      "price rise likely tonight (90%), buy before it goes up",
+      "125k net transfers in this GW"
      ],
      "delta": -0.12
     }
@@ -526,23 +527,23 @@
   "Vuskovic",
   "Robertson",
   "Lewis-Potter",
+  "De Cuyper",
   "Emegha",
-  "Araujo",
-  "De Cuyper"
+  "Araujo"
  ],
  "fallers": [
   "Davis",
   "Sarr",
-  "Lewis",
   "Dalot",
-  "Wilson",
+  "Lewis",
   "Meslier",
+  "Wilson",
   "O'Reilly",
   "R\u00faben",
   "Aina",
-  "Ahanor",
   "Graham",
-  "Gunter"
+  "Ahanor",
+  "King"
  ],
  "lineup_alerts": [
   {
