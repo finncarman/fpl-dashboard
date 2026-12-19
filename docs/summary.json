@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-19T00:16:24.129246+00:00",
+ "generated": "2026-12-19T05:36:57.018417+00:00",
  "next_gw": 16,
  "deadline": "2026-12-19T11:00:00+00:00",
  "entry": {
   "name": "Yo Yo Yohanna",
   "manager": "Finn Carman Kuh",
-  "overall_rank": 1180610,
+  "overall_rank": 1180609,
   "points": 888,
   "gw_points": 47,
-  "gw_rank": 7743173,
+  "gw_rank": 7743166,
   "bank": 5.9,
   "value": 103.9,
   "free_transfers": null,
@@ -51,7 +51,7 @@
    "status": "a",
    "news": "",
    "chance": null,
-   "lf_tonight": 0.966,
+   "lf_tonight": 1.161,
    "slot": 2,
    "is_captain": false
   },
@@ -68,7 +68,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": -0.063,
+   "lf_tonight": -0.126,
    "slot": 3,
    "is_captain": false
   },
@@ -80,12 +80,12 @@
    "form": 3.8,
    "xgi90": 0.14023255813953486,
    "mins_share": 0.9555555555555556,
-   "sel": 14.4,
+   "sel": 14.5,
    "proj3": 5.02,
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 1.092,
+   "lf_tonight": 0.068,
    "slot": 4,
    "is_captain": false
   },
@@ -102,7 +102,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 0.102,
+   "lf_tonight": 0.119,
    "slot": 5,
    "is_captain": false
   },
@@ -114,12 +114,12 @@
    "form": 5.2,
    "xgi90": 0.6392857142857142,
    "mins_share": 0.9333333333333333,
-   "sel": 20.1,
+   "sel": 20.0,
    "proj3": 6.77,
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": -0.529,
+   "lf_tonight": -0.682,
    "slot": 6,
    "is_captain": false
   },
@@ -136,7 +136,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 0.271,
+   "lf_tonight": 0.181,
    "slot": 7,
    "is_captain": false
   },
@@ -148,12 +148,12 @@
    "form": 7.2,
    "xgi90": 0.43739591218773655,
    "mins_share": 0.9785185185185186,
-   "sel": 23.3,
+   "sel": 23.2,
    "proj3": 7.57,
    "status": "a",
    "news": "",
    "chance": null,
-   "lf_tonight": -0.371,
+   "lf_tonight": -0.556,
    "slot": 8,
    "is_captain": false
   },
@@ -170,7 +170,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 0.817,
+   "lf_tonight": 0.968,
    "slot": 9,
    "is_captain": true
   },
@@ -187,7 +187,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 1.044,
+   "lf_tonight": 0.044,
    "slot": 10,
    "is_captain": false
   },
@@ -204,7 +204,7 @@
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": 0.248,
+   "lf_tonight": 0.314,
    "slot": 11,
    "is_captain": false
   },
@@ -221,7 +221,7 @@
    "status": "a",
    "news": "",
    "chance": null,
-   "lf_tonight": -0.21,
+   "lf_tonight": -0.244,
    "slot": 12,
    "is_captain": false
   },
@@ -233,12 +233,12 @@
    "form": 3.0,
    "xgi90": 0.20074074074074072,
    "mins_share": 0.9,
-   "sel": 21.0,
+   "sel": 20.8,
    "proj3": 4.11,
    "status": "a",
    "news": "",
    "chance": 100,
-   "lf_tonight": -2.281,
+   "lf_tonight": -0.148,
    "slot": 13,
    "is_captain": false
   },
@@ -255,7 +255,7 @@
    "status": "a",
    "news": "",
    "chance": null,
-   "lf_tonight": 0.045,
+   "lf_tonight": 0.042,
    "slot": 14,
    "is_captain": false
   },
@@ -272,7 +272,7 @@
    "status": "a",
    "news": "",
    "chance": null,
-   "lf_tonight": -0.577,
+   "lf_tonight": -0.619,
    "slot": 15,
    "is_captain": false
   }
@@ -291,7 +291,9 @@
       "form 6.4, 4.5 ppg",
       "xGC/90 1.65",
       "next 3: NEW(H) IPS(A) COV(A) (FDR 2.3)",
-      "6.6% owned (differential)"
+      "6.6% owned (differential)",
+      "price rise likely tonight (79%), buy before it goes up",
+      "52k net transfers in this GW"
      ],
      "delta": 5.37
     },
@@ -311,8 +313,8 @@
       "form 5.0, 5.5 ppg",
       "xGC/90 1.35",
       "next 3: IPS(H) FUL(A) TOT(A) (FDR 2.3)",
-      "27.9% owned",
-      "72k net transfers in this GW"
+      "28.0% owned",
+      "76k net transfers in this GW"
      ],
      "delta": 4.75
     }
@@ -331,8 +333,8 @@
       "xGI/90 0.36",
       "next 3: NEW(H) IPS(A) COV(A) (FDR 2.3)",
       "3.8% owned (differential)",
-      "price rise likely tonight (95%), buy before it goes up",
-      "122k net transfers in this GW"
+      "price rise likely tonight (112%), buy before it goes up",
+      "128k net transfers in this GW"
      ],
      "delta": 6.92
     },
@@ -342,7 +344,7 @@
       "form 6.4, 4.7 ppg",
       "xGI/90 0.45",
       "next 3: BOU(A) CHE(H) BRE(H) (FDR 3.0)",
-      "4.5% owned (differential)"
+      "4.4% owned (differential)"
      ],
      "delta": 6.85
     },
@@ -352,9 +354,9 @@
       "form 6.0, 4.7 ppg",
       "xGI/90 0.37",
       "next 3: AVL(H) COV(A) IPS(A) (FDR 2.3)",
-      "4.9% owned (differential)",
-      "price rise likely tonight (75%), buy before it goes up",
-      "109k net transfers in this GW"
+      "5.0% owned (differential)",
+      "price rise likely tonight (88%), buy before it goes up",
+      "113k net transfers in this GW"
      ],
      "delta": 6.68
     }
@@ -372,8 +374,9 @@
       "form 7.0, 5.1 ppg",
       "xGC/90 1.37",
       "next 3: COV(H) TOT(A) CRY(A) (FDR 2.3)",
-      "12.6% owned",
-      "311k net transfers in this GW"
+      "12.8% owned",
+      "price rise likely tonight (87%), buy before it goes up",
+      "327k net transfers in this GW"
      ],
      "delta": 6.59
     },
@@ -400,46 +403,6 @@
    ]
   },
   {
-   "sell": "Van Hecke",
-   "reasons": [
-    "tough run next 3: LIV(A) BOU(H) BHA(H) (avg FDR 3.7)",
-    "price fall risk tonight (-228% of the way to a drop)"
-   ],
-   "buys": [
-    {
-     "name": "Hill",
-     "why": [
-      "form 7.0, 5.1 ppg",
-      "xGC/90 1.37",
-      "next 3: COV(H) TOT(A) CRY(A) (FDR 2.3)",
-      "12.6% owned",
-      "311k net transfers in this GW"
-     ],
-     "delta": 2.93
-    },
-    {
-     "name": "Elvedi",
-     "why": [
-      "form 5.4, 4.1 ppg",
-      "xGC/90 1.23",
-      "next 3: FUL(H) AVL(A) HUL(A) (FDR 2.7)",
-      "0.6% owned (differential)"
-     ],
-     "delta": 1.51
-    },
-    {
-     "name": "Hume",
-     "why": [
-      "form 5.4, 3.9 ppg",
-      "xGC/90 1.70",
-      "next 3: CRY(H) EVE(A) MUN(A) (FDR 2.7)",
-      "2.2% owned (differential)"
-     ],
-     "delta": 1.42
-    }
-   ]
-  },
-  {
    "sell": "Mateta",
    "reasons": [
     "minutes risk: 29% of available minutes"
@@ -451,7 +414,7 @@
       "form 5.4, 5.8 ppg",
       "xGI/90 0.63",
       "next 3: CHE(A) LEE(H) LIV(H) (FDR 3.7)",
-      "31.2% owned (template)"
+      "31.1% owned (template)"
      ],
      "delta": 0.78
     },
@@ -471,11 +434,51 @@
       "form 3.8, 5.3 ppg",
       "xGI/90 0.54",
       "next 3: COV(H) TOT(A) CRY(A) (FDR 2.3)",
-      "32.8% owned (template)",
-      "price rise likely tonight (169%), buy before it goes up",
-      "237k net transfers in this GW"
+      "33.1% owned (template)",
+      "260k net transfers in this GW"
      ],
      "delta": -0.12
+    }
+   ]
+  },
+  {
+   "sell": "Raya",
+   "reasons": [
+    "poor form (2.0) for a 6.2m player"
+   ],
+   "buys": [
+    {
+     "name": "Kelleher",
+     "why": [
+      "form 6.4, 4.5 ppg",
+      "xGC/90 1.65",
+      "next 3: NEW(H) IPS(A) COV(A) (FDR 2.3)",
+      "6.6% owned (differential)",
+      "price rise likely tonight (79%), buy before it goes up",
+      "52k net transfers in this GW"
+     ],
+     "delta": 2.39
+    },
+    {
+     "name": "Tzolakis",
+     "why": [
+      "form 7.0, 5.6 ppg",
+      "xGC/90 1.47",
+      "next 3: MCI(A) LIV(H) LEE(H) (FDR 4.0)",
+      "14.5% owned"
+     ],
+     "delta": 2.39
+    },
+    {
+     "name": "Verbruggen",
+     "why": [
+      "form 5.0, 5.5 ppg",
+      "xGC/90 1.35",
+      "next 3: IPS(H) FUL(A) TOT(A) (FDR 2.3)",
+      "28.0% owned",
+      "76k net transfers in this GW"
+     ],
+     "delta": 1.77
     }
    ]
   }
@@ -519,32 +522,32 @@
   }
  ],
  "risers": [
-  "Evanilson",
-  "Gro\u00df",
-  "Vuskovic",
-  "Thiago",
-  "Jacquet",
   "De Cuyper",
   "Lewis-Potter",
-  "J.Timber",
-  "Maddison",
-  "Haaland",
   "Tavernier",
-  "Robertson"
+  "Jacquet",
+  "Silva",
+  "Haaland",
+  "J.Timber",
+  "Neto",
+  "Hill",
+  "\u00d8degaard",
+  "Saliba",
+  "Kelleher"
  ],
  "fallers": [
-  "Van Hecke",
-  "King",
-  "Manzambi",
-  "Okafor",
-  "Virgil",
-  "Dalot",
-  "Lewis",
-  "Wilson",
+  "McGinn",
   "Aina",
+  "Belloumi",
+  "Sadiki",
+  "Wilson",
   "Meslier",
+  "Cunha",
+  "R\u00faben",
   "O'Reilly",
-  "R\u00faben"
+  "Graham",
+  "Stroud",
+  "Fernandes"
  ],
  "lineup_alerts": [
   {
